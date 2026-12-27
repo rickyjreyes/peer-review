@@ -181,3 +181,13 @@ In the calibration-propagated run, open triage won 49.6% of simulated worlds and
 - `python -m unittest discover -s tests -v` for calibration regression checks
 
 Contributions, audits, alternative parameterizations, and adversarial tests are welcome.
+
+## Licence
+
+**All rights reserved.** You may run this repository for non-commercial scientific review,
+verification and replication, and publish what you find, including criticism. Any other use,
+including commercial use and redistribution, needs the author's written permission, and no patent
+licence is granted. The [LICENSE](LICENSE) has the full terms. It is a custom licence that legal
+counsel has not yet reviewed.
+
+Third-party material and works published elsewhere keep their own licences.
